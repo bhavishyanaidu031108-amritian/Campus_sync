@@ -21,3 +21,8 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
+
+# Local agent skill files
+.agents/
+skills-lock.json
+
